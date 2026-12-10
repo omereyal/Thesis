@@ -1,0 +1,183 @@
+\section{Methods}
+
+\subsection{Experimental System}
+\label{sec:system}
+
+The experimental system (Figure~\ref{fig:methods_system}) consisted of the PDMS chip (Section~\ref{sec:chip}), a syringe pump for delivering solutions, and an inverted microscope (Section~\ref{sec:microscopy}) enclosed in a cage incubator (Okolab) held at \qty{28}{\celsius}. The chip was placed in a small micro-environment chamber on the microscope stage. Solutions were delivered from \qty{5}{\milli\liter} syringes driven by a PHD ULTRA syringe pump (Harvard Apparatus) through silicone tubing (\qty{1}{\milli\meter} inner and \qty{3}{\milli\meter} outer diameter) connected to the chip inlet and outlet with stainless-steel couplers (Darwin Microfluidics). Before each experiment, the channels were filled with deionized water in a vacuum chamber to remove air, and the pre-filled tubing was then connected to the chip.
+
+\begin{figure}[H]
+  \centering
+    \includegraphics[width=0.75\linewidth]{Figures/methods/system_figure_600dpi.png}
+    \caption{Experimental system. \textbf{(a)} Workflow: a bacterial culture is prepared and combined with the treatments (high glucose, low glucose, and two bacteria-free controls), delivered to the chip with a syringe pump, and imaged on an inverted microscope. \textbf{(b)} The microscope inside the cage incubator and the syringe pump; the tubing enters the incubator through a side port. \textbf{(c)} The chip on the microscope stage, with the tubing connected to the channel inlets and outlets (during the incubation). \textbf{(d)} The chip during drying in the micro-environment chamber, with the tubing disconnected. Dry air is supplied to the chamber through a tube (left).}
+  \label{fig:methods_system}
+\end{figure}
+
+\subsection{Inoculation, Incubation and Treatments}
+\label{sec:inoculation}
+
+Bacteria were introduced by infusing the bacterial suspension (Section~\ref{sec:strains}) at \qty{1}{\milli\liter\per\hour} for \qty{15}{min}. Control channels, without bacteria, received minimal M9 containing the same glucose concentration as their incubation solution for the same period. The incubation then lasted \qty{25}{h} and consisted of four rounds, each a \qty{1}{h} infusion at \qty{0.75}{\milli\liter\per\hour} followed by \qty{5}{h} without flow, and a final \qty{1}{h} infusion. Every infusion contained glucose at \qty{10}{\mM} (high) or \qty{0.3}{\mM} (low). Bacterial channels received modified M9 (Section~\ref{sec:strains}); control channels received minimal M9, i.e., the same medium without MgSO$_4$, CaCl$_2$ and trace metals. One high-glucose and one low-glucose control were included in each experiment. The controls show how the chip dries without bacteria at each glucose concentration, including the osmotic effect of glucose; they differ from the bacterial channels also in the omitted supplements.
+
+\subsection{Drying}
+\label{sec:drying}
+
+Drying began when the tubing and couplers were disconnected from the chip, leaving the ports open. This moment is defined as time zero ($t = 0$) of all drying analyses. In the fast-drying experiments (five experiments), the small chamber was closed and dry air from a gas container was flowed into it, lowering the humidity around the chip. In the slow-drying experiments (two experiments), the small chamber was left open. In both modes, the cage incubator remained closed at \qty{28}{\celsius}.
+
+\subsection{Microfluidic Chip}
+\label{sec:chip}
+
+The chip is a two-dimensional soil analogue: circular grains represent the solid phase and the space between them forms the pore network. Each chip contains six independent channels, each with a \qtyproduct{5 x 5}{\milli\meter} working area and a grain (pillar) height of \qty{30}{\micro\meter}, under a PDMS layer of \qty{6}{\milli\meter} thickness (Figure~\ref{fig:methods_chip}). Grain radii followed a log-normal distribution between \qty{2}{} and \qty{125}{\micro\meter} \textcolor{blue}{(design parameters: ...)}, and the porosity of the analyzed region was 0.43--0.50 across channels \textcolor{blue}{(design value: ...)}.
+
+\textcolor{blue}{The design was transferred to a photomask, and a master was produced from it by photolithography at the HUJI Nano Center. A layer of photoresist (SU-8) was spin-coated onto a silicon wafer to a thickness corresponding to the grain height, baked, exposed to UV light through the mask, and developed, leaving the grains as the raised features of the master (hard-baked; surface silanized to ease PDMS release).} Chips were then produced by PDMS replica molding \cite{mcdonald_fabrication_2000,arellano-caicedoQuantificationGrowthNutrient2024} with some modifications. Sylgard 184 base and curing agent were mixed at a curing agent-to-base ratio of 1:8, degassed under vacuum in the mixing container, poured onto the master and degassed again until no bubbles were visible. The PDMS was cured at \qty{60}{\celsius} for \qty{2}{h}, peeled off, cut to size, and inlet and outlet holes were punched with a \qty{1.2}{\milli\meter} biopsy punch. The device was then cleaned, dried and bonded to a \qtyproduct{76 x 26 x 1}{\milli\meter} glass slide after surface activation with a handheld plasma pen (Elveflow) for \qty{2}{min} per chip, and heated at \qty{90}{\celsius} for \qty{1}{h} to strengthen the bond.
+
+\begin{figure}[H]
+  \centering
+    \includegraphics[width=0.75\linewidth]{Figures/methods/chip_figure_final_with_grains_wide.png}
+    \caption{PDMS microfluidic soil-analogue chip. \textbf{(a)} Photograph of the PDMS device bonded to a glass slide, containing six independent channels. The blue box marks the channel shown in (b). \textbf{(b)} Design of a single channel. The working area contains the grains (black) and the pore space (white), flanked by the inlet and outlet regions. The inset magnifies the boxed region (scale bar, \qty{100}{\micro\meter}). \textbf{(c)} Grain-size distribution of the channel shown in (b), measured on its mask in the central 75\% of each image dimension ($n = 6964$ grains). Grain radius is the radius of a circle with the same area as the grain, binned in 30 logarithmically spaced classes; the dashed line marks the median, $r_{50} = \qty{10.3}{\micro\meter}$. The six channels of this chip had similar distributions ($r_{50} = \qtyrange{10.3}{11.7}{\micro\meter}$).}
+  \label{fig:methods_chip}
+\end{figure}
+
+\subsection{Bacterial Strains and Culture Conditions}
+\label{sec:strains}
+
+Two strains of \textit{Pseudomonas putida} with contrasting motility were used. \textit{P. putida} KT2440 \cite{nelson_complete_2002} (WT) is highly motile and a strong biofilm former \cite{lopez-sanchezBiofilmFormationdefectiveMutants2016}, making it a robust colonizer of surfaces, whereas its \fliM{} mutant \cite{dechesne_hydration-controlled_2010,scheidweiler_spatial_2024} is non-motile and therefore provides a low-dispersal comparison. Together, the two strains allow the effect of motility on spatial distribution and on the response to drying to be investigated. Both carry the plasmid pMRE142 (Addgene \#118494) \cite{schlechter_chromatic_2018}, which expresses sGFP2 constitutively and confers kanamycin resistance (Table~\ref{tab:strains}), so that the cells can be imaged by their GFP signal.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Bacterial strains used.}
+\label{tab:strains}
+\begin{tabularx}{\linewidth}{@{} l l l Y @{}}
+\toprule
+Strain & Genotype & Marker and resistance & Phenotype \\
+\midrule
+WT & KT2440 & sGFP2 (pMRE142), kanamycin & High motility; strong biofilm former \\
+\fliM{} & KT2440 \fliM{} & sGFP2 (pMRE142), kanamycin & Non-motile \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The modified M9 medium was prepared from M9 Minimal Salts Base (Formedium, 5$\times$) diluted to 1$\times$, corresponding to final concentrations of \qty{47.8}{\mM} Na$_2$HPO$_4$, \qty{22.0}{\mM} KH$_2$PO$_4$, \qty{8.6}{\mM} NaCl and \qty{18.7}{\mM} NH$_4$Cl, and supplemented with \qty{2}{\mM} MgSO$_4$, \qty{0.1}{\mM} CaCl$_2$ and a trace-metals mixture (Teknova) \cite{mohamed_adaptive_2020}. Minimal M9, used for the bacteria-free controls, was the same medium without MgSO$_4$, CaCl$_2$ and trace metals. Glucose was added to both media at \qty{10}{\mM} (high) or \qty{0.3}{\mM} (low).
+
+Prior to each experiment, the strains were cultured overnight in \qty{5}{\milli\liter} LB Lennox broth supplemented with \qty{50}{\micro\gram\per\milli\liter} kanamycin, inoculated from a plate streaked from a glycerol stock, at \qty{28}{\celsius} with agitation at \qty{220}{rpm}. The cells were harvested by centrifugation (\qty{15}{min}, $4500 \times g$), resuspended in modified M9 and centrifuged a second time under the same conditions. After washing, the cells were resuspended in modified M9 and adjusted to $\mathrm{OD}_{600} = 0.5$ with a cell density meter (Ultrospec 10, Biochrom), and the suspension was then diluted 1:10 in the same medium before it was introduced into the chip.
+
+\subsection{Calibration}
+\label{sec:calibration}
+
+\subsubsection{Colony Forming Units}
+
+To relate the optical density of the inoculum to the number of cells delivered to the chip, a colony forming unit (CFU) calibration was performed for \textit{P. putida} (WT). The culture was grown overnight in LB Lennox broth, centrifuged (\qty{15}{min}, $4500 \times g$), resuspended in modified M9 and adjusted to $\mathrm{OD}_{600} = 0.54$. The suspension was serially diluted tenfold, and \qty{100}{\micro\liter} of each dilution was plated in duplicate on LB agar and incubated overnight at \qty{28}{\celsius}.
+
+Colonies were counted on plates within the countable range. The two plates of the $10^{-4}$ dilution had 123 and 132 colonies (mean 127.5). The concentration of the original suspension was calculated as
+\begin{equation}
+    \mathrm{CFU~mL^{-1}} = \frac{N}{D \times V},
+\end{equation}
+where $N$ is the number of colonies, $D$ the dilution factor and $V$ the plated volume in milliliters. This gave $1.28 \times 10^{7}~\mathrm{CFU~mL^{-1}}$, corresponding to $2.36 \times 10^{7}~\mathrm{CFU~mL^{-1}}$ per $\mathrm{OD}_{600}$ unit. For the inoculum used in the experiments ($\mathrm{OD}_{600} = 0.5$, diluted 1:10), this corresponds to approximately $1.2 \times 10^{6}~\mathrm{CFU~mL^{-1}}$.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Figures/methods/IMG_5033.jpeg}
+    \caption{The $10^{-4}$ dilution plates, with the counted colonies marked.}
+    \label{fig:cfu_plates}
+\end{figure}
+
+\subsubsection{Growth Curves}
+
+The effect of glucose on growth was measured in a plate reader (Synergy H1, BioTek) for \textit{P. putida} KT2440 (WT) and its \fliM{} mutant in modified M9. Eleven glucose concentrations between 0 and \qty{200}{\mM} were tested for each strain, with four wells per concentration from the same culture. Wells with modified M9 containing 0 or \qty{200}{\mM} glucose and no bacteria (four each) served as blanks, giving 96 wells in total. Cultures were prepared as in Section~\ref{sec:strains}, adjusted to $\mathrm{OD}_{600} \approx 0.5$ and diluted 1:100 into the wells. Plates were incubated at \qty{28}{\celsius} with continuous orbital shaking, and $\mathrm{OD}_{600}$ was read every \qty{20}{min} for \qty{72}{h}. Plate-reader values depend on the volume and path length of the well and are therefore not directly comparable with the readings of the cell density meter.
+
+Based on these curves, two glucose concentrations that gave clearly different growth, \qty{10}{\mM} and \qty{0.3}{\mM}, were chosen to represent high and low glucose availability. After \qty{25}{h}, the blank-corrected $\mathrm{OD}_{600}$ (mean of four wells) was 0.84 (WT) and 0.74 (\fliM{}) at \qty{10}{\mM}, compared with 0.06 and 0.05 at \qty{0.3}{\mM}. In separate OD measurements of cultures over the duration of the incubation (\qty{25}{h}), minimal M9 did not support sufficient growth, and the medium was therefore supplemented to modified M9.
+
+\begin{figure}[H]
+  \centering
+    \begin{subfigure}[t]{0.45\textwidth}
+        \includegraphics[width=\linewidth]{Figures/methods/p_putida_WT_growth_curve.png}
+        \caption{WT}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.53\textwidth}
+        \includegraphics[width=\linewidth]{Figures/methods/p_putida_Dflim_growth_curve.png}
+        \caption{\fliM{}}
+    \end{subfigure}
+    \caption{Optical density at 600 nm ($\mathrm{OD}_{600}$) as a function of time for (a) \textit{Pseudomonas putida} KT2440 (WT) and (b) its \fliM{} mutant under different glucose concentrations. Lines show the mean of four wells; the shaded area shows the standard deviation.}
+    \label{fig:OD}
+\end{figure}
+
+\subsection{Microscopy}
+\label{sec:microscopy}
+
+Imaging was performed on a Nikon Eclipse Ti2 inverted microscope with a Plan Fluor 10$\times$/0.3 Ph1 DL objective and a Prime BSI sCMOS camera (Teledyne Photometrics; 16-bit, HDR gain mode, no binning). Two imaging channels were acquired. Phase-contrast images (Ph1), referred to below as brightfield (BF), were taken with the transmitted-light LED of the microscope and the Ph1 condenser, with an exposure of \qty{2}{ms} and an LED intensity setting of 25.8 in the WT experiments \textcolor{blue}{(verify for the third WT experiment)} and 28.0 in the two \fliM{} experiments. GFP fluorescence was excited at \qty{470}{nm} with an LED light source (pE-800, CoolLED) at 25\% intensity, with an exposure of \qty{300}{ms}, through a quad-band filter cube (DAPI/FITC/TRITC/Cy5) with a 515/30~nm emission filter; these settings were the same in all experiments. For each microfluidic channel, a $5 \times 5$ grid of adjacent fields of view with \qty{15}{\percent} overlap was acquired with a motorized encoded XY stage, and the tiles were stitched into one image of the working area (pixel size \qty{0.664}{\micro\meter}). Acquisition and stitching were performed in NIS-Elements (v6.10.01). Images were acquired every \qty{1}{h} during the incubation and every \qty{30}{min} during the drying, and the focus was set manually.
+
+
+\subsection{Scanning Electron Microscopy}
+\label{sec:sem}
+
+To image the bacteria at the scale of single cells, a separate experiment was run for scanning electron microscopy (SEM), with WT \textit{P.~putida} at \qty{3}{\mM} (high) and \qty{0.3}{\mM} (low) glucose. The chip was incubated as described in Section~\ref{sec:inoculation}, allowed to dry partially \textcolor{blue}{(for about ... h)}, and then fixed. Samples were prepared following the protocol of the microscopy unit of the Faculty of Agriculture, with modifications for the chip. The bacteria were fixed with \qty{4}{\percent} glutaraldehyde in PBS (pH 7.2) at room temperature three times for \qty{10}{min}: the fixative was infused into the chip with the syringe pump twice, the chip was then opened to expose the pore space \textcolor{blue}{(how)}, and a third fixation was performed with the system open. The samples were rinsed in the same buffer three times for \qty{5}{min} and dehydrated in a graded ethanol series (30, 50, 70, 90 and \qty{95}{\percent}, twice for \qty{5}{min} each) followed by \qty{100}{\percent} ethanol (three times for \qty{5}{min}). They were dried in a critical point dryer (K850, Quorum), mounted on metal stubs and sputter-coated with gold/palladium (Q150T ES, Quorum). Images were acquired with a scanning electron microscope (JSM-IT710HR, JEOL) in high-vacuum mode with the secondary electron detector at an accelerating voltage of \qty{10}{kV}.
+
+
+\subsection{Image Analysis}
+\label{sec:analysis}
+
+Image analysis was performed in Python; the pipeline is summarized in Figure~\ref{fig:methods_pipeline}. The stitched BF and GFP time series (16-bit) were rotated and cropped in Python. On the first BF frame, the left-top and left-bottom corners of the working area were marked by hand, and the rotation that makes this edge vertical was applied to every frame of both channels (bilinear interpolation). Each frame was then cropped from the left-top corner to the size of the working area defined on the dry image used for the solid mask (Section~\ref{sec:mask}), so that the mask and the time series overlap, and finally to the central 75\% of each image dimension (about \qtyproduct{3.7 x 3.7}{mm}). The same transformation was applied to all frames of an acquisition. In one experiment the first frame was displaced relative to the rest of the series and was registered onto the second frame.
+
+\begin{figure}[H]
+  \centering
+    \includegraphics[width=\linewidth]{Figures/methods/flowchart_v6.pdf}
+    \caption{Image-analysis pipeline. The BF and GFP time series were rotated and cropped together, and the solid mask was made automatically from a dry image of the chip registered onto the time series. Pore geometry (gray) was computed from the mask and also provided inputs to the classifier (distance to the grains, pore-body features). The BF images were segmented into water and air in a rule-based stage, corrected by a classifier trained on hand-labeled windows, and constrained to one-way drying (blue). The GFP signal (green) was corrected for uneven tile illumination and entered the segmentation only by preventing GFP-positive pixels from starting air in the rule-based stage, and thus indirectly through the rule-based label used by the classifier. The analysis (bottom) combines the water--air labels, the pore geometry and the GFP signal as indicated in each box.}
+  \label{fig:methods_pipeline}
+\end{figure}
+
+\subsubsection{Solid Mask and Pore Geometry}
+\label{sec:mask}
+
+The solid phase was defined from a dry image of the chip acquired before solution injection, with a 10$\times$ air objective in BF mode. In this image the background is bright and each grain is outlined by a dark circle. The image was rotated and cropped to the working area in the same way as the time series. Because the dry image and the time series were stitched separately, they differed by a few pixels, up to about 8~px at the image corners; the dry image was therefore registered onto the first drying frame with a smooth displacement field, fitted to the local shifts found by phase correlation of overlapping windows, leaving a misalignment below 1~px. The solid mask was then made automatically: each grain was detected from its dark outline and filled as a circle, dark defects were counted as solid, and the narrow necks between neighboring grains were kept as pore. The mask was cropped to the central 75\%, and all pixels outside it form the pore space.
+
+Pore geometry was computed from the mask of each channel with PoreSpy \cite{gostick_porespy_2019}. The Euclidean distance transform (EDT) gives, for each pore pixel, its distance to the nearest grain wall; the local thickness gives the radius of the largest circle inside the pore that covers the pixel \cite{hildebrand_new_1997}; and the SNOW algorithm \cite{gostick_versatile_2017} divides the pore space into pore bodies, each characterized by its equivalent radius $r_{eq} = \sqrt{A/\pi}$. Lengths were converted with the pixel size rounded to \qty{0.66}{\micro\meter}.
+
+\subsubsection{Water--Air Segmentation}
+
+The pore space was classified as water or air in each frame in two stages. For each replicate, the first frame with new air in any pore (drying onset) was identified by eye, and the frames before it were treated as static.
+
+\textbf{Rule-based stage.} The first stage uses three physical facts: air is darker than water in BF, the air--water interface appears as a dark line, and drying is one-way, so a pixel that has become air does not return to water. Each frame was normalized to the median of its solid pixels and compared with a reference, the mean of the last five static frames (or of all of them, if fewer). Thresholds were set as multiples of the noise level, the robust spread of the darkening over up to 15 static frames preceding the reference frames; when fewer than three such frames were available, the noise was measured on the first eight frames after the reference, using only the water-side spread, which drying does not affect. Air and water seeds were grown with a marker-based watershed whose boundaries follow the dark interface line. Drying was also detected as a persistent change in brightness of either sign, because biofilm can brighten as it dries. A SNOW pore body was set to air when most of it (at least 60\%) was air, and each pore body was treated as draining as a whole from the first frame in which at least 40\% of it was air, because pores drain largely one at a time \cite{fantinel_drying_2017}. Two further rules assume that the chip is dry at the end: a pixel that had reached its own final level was counted as air, and initial water that never changed was counted as air; the classifier stage and the weighting of the last frame (below) correct part of this, but residual water at the end is still under-detected (see validation). Replicates that were not saturated at the start received an additional detection of the initial air. In the bacterial channels, GFP-positive pixels (Section~\ref{sec:gfp}), expanded by 3~px to cover the cell edges, were not allowed to start air, because cells also appear dark in BF; they were not set to water, but were labeled from their surroundings. In the bacteria-free controls no GFP mask was applied. In the high-glucose channels, where dense biofilm darkens and contracts as it dries, no new air was allowed where the biofilm was contracting between frames; this rule did not improve the segmentation of the low-glucose channels and was not used there.
+
+\textbf{Classifier stage.} A gradient-boosting classifier (scikit-learn \cite{pedregosa_scikit-learn_2011}) then corrected the first-stage labels for each pixel and frame. Its inputs were the first-stage label and features derived from BF only: intensity and its changes relative to the static frames and to the end of the series, local texture, the dark-line map, distance to the grains, the same temporal features of the pore body, time relative to the drying onset, and the appearance of the pre-drying mean image (brightness, texture and small dark spots), which marks biofilm. Neither GFP intensity nor the treatment was used as an input. Each pixel was then assigned a single drain frame that best fitted the classifier probabilities over all frames (one-way drying). Because residual water thins and darkens before the end of drying and can then resemble air, the last frame was given a higher weight in this fit, so that water remaining at the end was not labeled as air, and the drain-frame map was smoothed with a $7 \times 7$ median filter (Figure~\ref{fig:methods_segmentation}).
+
+\begin{figure}[H]
+  \centering
+    \includegraphics[width=\linewidth]{Figures/methods/segmentation_steps.png}
+    \caption{Segmentation of water, air and solid from BF images, with GFP-positive cells. Example region (\qtyproduct{400 x 400}{\micro\meter}) of a high-glucose channel with WT \textit{P. putida} at $t = \qty{18.5}{h}$ of drying. \textbf{(a)} BF image. \textbf{(b)} Relative darkening of each pore pixel, (ref $-$ frame)/ref, where ref is the mean of the last five frames before the drying onset; air entering the pore space darkens the image, and the air--water interface, a dark line in BF, appears bright in this map. \textbf{(c)} Labels of the rule-based stage. \textbf{(d)} Final labels from the classifier, which uses BF features over time and the rule-based label, followed by the one-way drying constraint (a pixel that has become air does not return to water). \textbf{(e)} Raw GFP fluorescence without background subtraction, linear display from 300 to 6000 counts. \textbf{(f)} GFP-positive pixels (GFP above the 97th percentile of the grain-interior pixels in the same frame, objects of at least 5~px) in semi-transparent green over the final labels from (d); green over water appears teal and green over air appears light green, so GFP-positive pixels occur in both phases. GFP entered the segmentation only by preventing GFP-positive pixels from starting air in the rule-based stage, and through the rule-based label, which is an input of the classifier; GFP intensity itself was not a classifier feature. Blue, water; yellow, air; gray, solid. Scale bars, \qty{100}{\micro\meter}.}
+  \label{fig:methods_segmentation}
+\end{figure}
+
+\textbf{Ground truth and validation.} The classifier was trained on 176 windows of $200 \times 200$~px labeled by hand (water, air, solid, unsure) in four experiments, chosen to include drying fronts, the first and last frames, dense biofilm, and areas where earlier versions were wrong; a separate set of 28 windows from the last frames, not used for training, served as an independent test. The labels were made by correcting a pre-filled segmentation; the labeler saw the BF frames around the labeled frame but not the GFP. In leave-one-replicate-out cross-validation, the pixel accuracy was 0.81 for the rule-based stage and 0.92 after the classifier (high glucose 0.89, low glucose 0.94, controls 0.97); because the windows were chosen to include difficult regions, accuracy over whole frames is expected to be higher. On the 28 independent test windows, which were placed in difficult regions of the last frame, the accuracy was 0.84. The fifth experiment was segmented with the same classifier, without training windows of its own; on ten windows labeled in it afterwards, the accuracy was 0.93. Most remaining errors were residual water labeled as air, so the water remaining at the end of drying (saturation 0.000--0.069 at the last frame) is underestimated.
+
+Saturation was calculated per frame as the number of water pixels divided by the number of pore pixels.
+
+\subsubsection{GFP Signal}
+\label{sec:gfp}
+
+The stitched GFP images showed tile-shaped differences in illumination, with brighter tile borders. They were corrected with a multiplicative gain map, estimated from the GFP of the grains, which contain no bacteria, after subtraction of the camera offset, as the product of a horizontal and a vertical gain profile; the BF images and the segmentation were not changed. For the GFP time series and $r_{norm}$, the background of each frame was the median GFP of the solid pixels, subtracted with negative values set to zero. For the distribution of the bacteria before drying (Section~\ref{sec:distribution}), the background $B$ was taken from the bacteria-free control channels of the same experiment (median GFP of their pore space, 241--252 counts), so that only signal above that of a channel without bacteria was counted; the grain interior was not used there because next to bright cells it contains glow from them. GFP-positive pixels were defined per frame as pixels above the 97th percentile of the GFP signal on the grain interiors, forming objects of at least 5~px. GFP intensity is used as a proxy of cell density and biofilm biomass, not of viability. In dense biofilm the camera saturated, so GFP intensity is underestimated there; in dense regions the GFP-positive mask also includes the space between cells, because of a diffuse glow above the threshold, so the GFP-positive area measures the area occupied by cells rather than the area of the cells themselves.
+
+\subsubsection{Bacterial Distribution Across Pore Sizes and Distance from the Grain Surface}
+\label{sec:distribution}
+
+The distribution of the bacteria at the end of the incubation was described without a GFP threshold, from the GFP signal above the control background $B$, averaged over the first three frames. For pore size, the pore space was divided by local-thickness radius into small, medium and large pores, each holding about one third of the pore area, and the share of the GFP signal in each class was compared with the share of the pore area, which is the expected value for an even spread. For the position within the pores, the mean of $(\mathrm{GFP} - B)/(\overline{\mathrm{GFP}}_{pore} - B)$ was calculated at each distance from the grain surface (EDT), where $\overline{\mathrm{GFP}}_{pore}$ is the mean over the pore space; a value of 1 corresponds to an even spread, and the peak within \qty{2}{\micro\meter} of the surface was used as a measure of enrichment at the grain surfaces. Because of the remaining mask--GFP offset, the mask edge and the optical resolution, this measure resolves about \qty{2}{\micro\meter}, and cells on the chip floor or ceiling appear as cells in the pore.
+
+During drying, the pore-size distribution occupied by the bacteria was summarized by the geometric mean pore radius (local thickness or EDT), $r_{geom}$, weighted by the background-subtracted GFP intensity, and normalized by that of the whole pore space: $r_{norm} = r_{geom}(\mathrm{GFP}) / r_{geom}(\mathrm{pore})$, so that $r_{norm} < 1$ means that the bacteria sit in smaller pores than the average.
+
+\subsubsection{Capillary Pressure}
+
+Capillary pressures were calculated from the Young--Laplace equation for the in-plane curvature,
+\begin{equation}
+    P = \frac{\gamma \cos\theta}{r},
+\end{equation}
+where $\gamma$ is the surface tension of water ($0.072~\mathrm{N\,m^{-1}}$), $\theta$ the contact angle (taken as $0^\circ$; biofilm can make surfaces less wettable \cite{epstein_bacterial_2011}, so this is an approximation), and $r$ a pore radius. The chip depth is the same in all experiments, so the out-of-plane curvature adds a constant that was left out; the values are therefore relative: differences between them are meaningful, but ratios are not.
+
+Within a connected water cluster the pressure is approximately uniform and is set at its air--water interface, whereas a pore has an entry pressure, the pressure needed for air to invade it. Three quantities were calculated. (i) The entry pressure of each pore pixel, from its local-thickness radius; per frame, its distribution was summarized for the water, the air, the pixels that dried since the previous frame, and the GFP signal. (ii) The entry pressure of each SNOW pore body, from the largest inscribed radius in the body, together with its drain frame (the first frame in which less than half of the body is water), to test whether bodies drain in order of entry pressure and whether bodies rich in bacteria drain later. (iii) The pressure of each water cluster (4-connected, at least 200~px) in each frame, from the mean of $1/r$ over its interface pixels (water pixels next to air); clusters without an air interface were excluded.
+
+\subsubsection{Water Connectivity}
+
+Water clusters were identified in each frame as 4-connected (edge-sharing) regions of water pixels, and their number and the size of the largest cluster were recorded. The fraction of the initial biomass in connected water was calculated as the GFP signal inside the largest cluster divided by the total GFP in the pore space at the first frame.
+
+\subsection{Statistical Analysis}
+\label{sec:stats}
+
+Each treatment was run in two replicate channels per experiment, in three experiments with the WT and two with the \fliM{} mutant, and each chip also contained one high-glucose and one low-glucose control. Channels of the same chip share the chip and the day, so the experiment was treated as the independent unit: all channels are shown in the figures, and for the tests the replicate channels were averaged within each experiment. For comparisons of drying between chips, time was measured from the drying start of each chip, the first frame in which any channel had fallen 0.10 below its starting saturation, and the two controls were combined into one control group. Drying was summarized by the time to half-drained, the time at which the saturation of a channel fell to half of its starting value (mean of the first three frames). Enrichment of the bacteria was tested against an even spread: the GFP share in small pores against the pore-area share of that class (paired $t$-test), and the peak of the GFP profile within \qty{2}{\micro\meter} of the grain surface against 1 (one-sample $t$-test). Differences between the control, low-glucose and high-glucose channels were tested with Page's trend test over chips and with paired $t$-tests with Holm correction; for comparisons within a chip, a linear mixed model with the experiment as a random intercept (statsmodels) was also fitted to all channels. The positions of the channels on the chip were the same in all experiments, so treatment and position are confounded in comparisons of drying time.

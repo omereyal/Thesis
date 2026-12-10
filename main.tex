@@ -1,0 +1,77 @@
+\documentclass[12pt]{article}
+% Compile with LuaLaTeX (Overleaf: Menu > Compiler > LuaLaTeX)
+\usepackage[bidi=basic,english]{babel}
+\babelprovide[import]{hebrew}
+\babelfont[hebrew]{rm}{FreeSans}
+% --- Bibliography ---
+\usepackage[backend=biber,style=numeric,sorting=nty]{biblatex}
+\AtEveryBibitem{%
+  \clearfield{doi}\clearfield{url}\clearfield{isbn}\clearfield{eprint}}
+\addbibresource{ref.bib}
+
+% --- Layout & graphics ---
+\usepackage[top=2.2cm,bottom=2.2cm,left=2.2cm,right=2.2cm]{geometry}
+\usepackage{graphicx}
+\graphicspath{{./images/}}
+\usepackage{amsmath}
+\usepackage{xcolor}
+
+% --- Tables & math helpers ---
+\usepackage{array}
+\usepackage{booktabs,tabularx,multirow,upgreek}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}m{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}m{#1}}
+\newcommand{\D}{\ensuremath{\Updelta}}
+\newcommand{\fliM}{\ensuremath{\Updelta}\textit{fliM}} % \fliM{} in running text
+\usepackage{siunitx}
+\DeclareSIUnit{\Molar}{M}
+\DeclareSIUnit{\mM}{\milli\Molar}
+
+% --- Figures ---
+\usepackage{subcaption}
+\captionsetup{font={small},labelfont=bf,labelsep=period}
+\captionsetup[table]{position=top}
+\usepackage{tikz}
+\usetikzlibrary{spy}
+\usepackage{float}
+\usepackage{setspace}
+
+
+% --- Hyperlinks: load near the end ---
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\title{Linking Microbial Spatial Organization and Water Dynamics in Soils}
+\author{Omer Eyal}
+\date{February 2026}
+
+\begin{document}
+
+\onehalfspacing
+
+\input{cover}
+\input{cover_heb}
+\input{cover_sig}
+
+\selectlanguage{english}
+
+\clearpage
+\tableofcontents
+\clearpage
+
+\input{Introduction}
+
+\input{obj&hypo}
+
+\input{Methods}
+
+\input{Results}
+
+\section{Acknowledgments}
+\section{Data Availability}
+\section{Code Availability}
+
+
+\printbibliography[heading=bibintoc]
+
+\end{document}

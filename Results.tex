@@ -1,0 +1,47 @@
+\section{Results \& Discussion}
+
+This chapter follows the research design (Figure~\ref{fig:design}). It first describes how the bacteria colonized the pore network under high and low glucose and how the water was distributed during drying (Section~\ref{sec:res_overview}). It then quantifies where the bacteria were located before drying, across pore sizes and relative to the grain surfaces (Section~\ref{sec:res_location}), compares the motile and non-motile strains (Section~\ref{sec:res_motility}), and examines how the bacteria affected drying (Section~\ref{sec:res_drying}) and how drying changed the bacterial distribution (Section~\ref{sec:res_redistribution}). Results from the three WT and two \fliM{} experiments are shown for every channel, and statements about consistency refer to the experiment as the independent unit (Section~\ref{sec:stats}).
+
+\subsection{Bacterial Colonization and Water Distribution in the Pore Network}
+\label{sec:res_overview}
+
+Figure~\ref{fig:res_segmented} shows three channels of one WT chip during drying: high glucose, low glucose and a control without bacteria. At the start of drying, the high-glucose channel was covered by dense GFP-positive biomass, whereas in the low-glucose channel GFP-positive cells formed small clusters at grain contacts and in narrow pore throats. The area with dense GFP-positive cells was about four times larger in the high-glucose channel shown than in the low-glucose channel, and about twice as large in the second high-glucose channel of this chip. During drying, air entered from the lower edge of the imaged area and advanced as an irregular front, leaving isolated water clusters behind. Larger pores tended to drain earlier than smaller ones: at \qty{10}{h}, \qty{82}{\percent} of the largest pores in the high-glucose channel that were wet at the start had drained, compared with \qty{52}{\percent} of the smallest, and the same order was found in the low-glucose and control channels. The high-glucose channel shown remained fully saturated until about \qty{8.5}{h}; the second high-glucose channel of this chip drained earlier, and the order in which the low-glucose and control channels drained was not consistent between chips. This figure therefore illustrates the patterns, and drying is compared over all channels and chips in Section~\ref{sec:res_drying}.
+
+\begin{figure}[H]
+  \centering
+    \includegraphics[width=0.9\linewidth]{Figures/results/overview_WT_05_10.pdf}
+    \caption{Example of drying in one WT chip (experiment 05\_10\_26). Rows show a high-glucose (a), a low-glucose (b) and a control channel without bacteria (c); for each, BF with GFP above the control background (green) and the segmentation (water blue, air off-white, grains brown, GFP-positive cells green). Columns are hours since the start of drying; $S$ is the saturation of the imaged pore space. The right-hand column shows the boxed \qty{300}{\micro\meter} regions at \qty{9}{h}. Scale bars, \qty{1}{mm} and \qty{100}{\micro\meter}.}
+  \label{fig:res_segmented}
+\end{figure}
+
+SEM images from a separate experiment show the same contrast at the scale of single cells (Figure~\ref{fig:res_sem}). In this experiment the high-glucose concentration was \qty{3}{\mM} rather than \qty{10}{\mM}, and the chip was fixed after the incubation and a short period of drying (Section~\ref{sec:sem}). Under low glucose, only a few cells were present, located along the grain surfaces and in narrow gaps between neighboring grains (about \qty{11}{\micro\meter} wide in Figure~\ref{fig:res_sem}a). Under high glucose, a dense mass of cells and fibrous material spanned a gap of about \qty{60}{\micro\meter} between grains (Figure~\ref{fig:res_sem}b). The fibrous material is consistent with EPS of the biofilm matrix, although the dehydration steps of sample preparation can also produce or accentuate such strands \textcolor{blue}{[citation]}. These observations suggest that glucose availability affected not only the amount of biomass but also the pore sizes and positions it occupied, which is quantified in the next section.
+
+\begin{figure}[H]
+  \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \includegraphics[width=\linewidth]{Figures/results/low_SEM_cells.png}
+        \caption{Low glucose}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \includegraphics[width=\linewidth]{Figures/results/high_SEM_v3_fib.png}
+        \caption{High glucose}
+    \end{subfigure}
+    \caption{SEM images of WT \textit{P.~putida} in the chip at (a) \qty{0.3}{\mM} and (b) \qty{3}{\mM} glucose, from a separate experiment fixed after the incubation and a short period of drying. Circles are the PDMS grains. Red lines mark the edge-to-edge distance between neighboring grains, measured with the scale bar: (a) about \qty{11}{\micro\meter}, (b) about \qty{60}{\micro\meter}. Scale bars, \qty{10}{\micro\meter}.}
+  \label{fig:res_sem}
+\end{figure}
+
+
+\subsection{Bacterial Distribution Before Drying}
+\label{sec:res_location}
+
+To test whether glucose availability changed where the bacteria were located before drying, the GFP signal at the start of drying, before any pore had drained, was compared with the expectation for an even spread over the pore space (Section~\ref{sec:distribution}). Three measures were used: the share of the signal in small, medium and large pores; the signal as a function of distance from the grain surface; and the share of the signal held by the brightest \qty{10}{\percent} of the pore pixels, a measure of how clustered the signal is. Because these measures describe the state before drying, the two slow-drying experiments were included with the three fast-drying ones, giving five WT chips.
+
+Under both glucose levels, GFP-positive cells were found more in small pores and close to the grain surfaces than expected for an even spread (Figure~\ref{fig:res_location}). The small pores made up about \qty{30}{\percent} of the pore area but held a median of about \qty{41}{\percent} of the signal under high glucose and \qty{50}{\percent} under low glucose (Figure~\ref{fig:res_location}a), and in the wall zone the signal reached about 1.6 and 2.0 times the pore average, respectively (Figure~\ref{fig:res_location}b). Both enrichments were stronger under low glucose (small-pore share $p = 0.003$, wall peak $p = 0.003$), whereas under high glucose a larger share of the signal was found in medium and large pores and away from the grain surfaces. The signal was also more clustered under low glucose: the brightest \qty{10}{\percent} of the pore pixels held a median of about \qty{66}{\percent} of the signal, compared with \qty{37}{\percent} under high glucose ($p < 0.001$), and it was higher under low glucose in all five chips (Figure~\ref{fig:res_location}c).
+
+\begin{figure}[H]
+  \centering
+    \includegraphics[width=\linewidth]{Figures/results/Fig2_before_drying_location_WT.pdf}
+    \caption{Location of GFP-positive cells at the start of drying in five WT chips (three fast-drying, two slow-drying). For each channel, the first three frames were averaged, before any pore had drained, and the background of the chip's control channels was subtracted. (a) Share of the GFP signal in small, medium and large pores, classed by local-thickness radius into thirds of each chip's pore area (small $<$ \qtyrange{10.6}{11.3}{\micro\meter}, large $\geq$ \qtyrange{15.2}{15.9}{\micro\meter}); gray bars show each class's share of the pore area, the share expected for an even spread. (b) GFP against distance from the grain surface, as (GFP $-$ $B$)/(pore mean $-$ $B$), so that 1 (dashed line) is the pore average; lines and bands show the mean $\pm$ SD over channels, and the gray band marks the wall zone (0--\qty{2}{\micro\meter}). (c) Share of the GFP signal in the brightest \qty{10}{\percent} of pore pixels (0.1 for an even spread). Dots are channels (high glucose $n = 10$, low glucose $n = 9$; one low-glucose channel that started partly dry is excluded); boxes show the median and interquartile range, and whiskers extend to 1.5 times the interquartile range. $p$ values in the panels compare (a) the small-pore share with the pore-area share and (b) the wall-zone peak with 1, from linear mixed models with chip as a random intercept (Section~\ref{sec:stats}).}
+  \label{fig:res_location}
+\end{figure}
