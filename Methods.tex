@@ -116,7 +116,8 @@ To image the bacteria at the scale of single cells, a separate experiment was ru
 \subsection{Image Analysis}
 \label{sec:analysis}
 
-Image analysis was performed in Python; the pipeline is summarized in Figure~\ref{fig:methods_pipeline}. The stitched BF and GFP time series (16-bit) were rotated and cropped in Python. On the first BF frame, the left-top and left-bottom corners of the working area were marked by hand, and the rotation that makes this edge vertical was applied to every frame of both channels (bilinear interpolation). Each frame was then cropped from the left-top corner to the size of the working area defined on the dry image used for the solid mask (Section~\ref{sec:mask}), so that the mask and the time series overlap, and finally to the central 75\% of each image dimension (about \qtyproduct{3.7 x 3.7}{mm}). The same transformation was applied to all frames of an acquisition. In one experiment the first frame was displaced relative to the rest of the series and was registered onto the second frame.
+Image analysis was performed in Python; the pipeline is summarized in Figure~\ref{fig:methods_pipeline}. The stitched BF and GFP time series (16-bit) were rotated and cropped in Python. On the first BF frame, the left-top and left-bottom corners of the working area were marked by hand, and the rotation that makes this edge vertical was applied to every frame of both channels (bilinear interpolation). Each frame was then cropped from the left-top corner to the size of the working area defined on the dry image used for the solid mask (Section~\ref{sec:mask}), so that the mask and the time series overlap, and finally to the central 75\% of each image dimension (about \qtyproduct{3.7 x 3.7}{mm}). The same transformation was applied to all frames of an acquisition.
+
 
 \begin{figure}[H]
   \centering
