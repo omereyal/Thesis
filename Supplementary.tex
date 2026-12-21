@@ -1,0 +1,56 @@
+\clearpage
+\section*{Supplementary Figures}
+\addcontentsline{toc}{section}{Supplementary Figures}
+\label{sec:supp}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHfigure}{S\arabic{figure}}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/supp/FigS1_incubation_air_maps.pdf}
+    \caption{Air entered the pores in the no-flow waits of the incubation, and the infusions pushed part of it out; one cycle of one WT chip. (a) Maps of one channel per treatment. Left, \qty{7}{h}, the start of the second wait; middle, air that entered during the wait, 7 $\rightarrow$ \qty{12}{h} (black); right, air that the next infusion removed, 12 $\rightarrow$ \qty{13}{h} (black). Cream, air already present. Numbers under the maps give the air as a fraction of the pore space and the share of that air the infusion removed. In this wait the control gained 0.26 of the pore space, high glucose 0.11 and low glucose none, and the infusion then removed about half of the air in the control and the high-glucose channel. (b) Air in the same three channels at every incubation hour; blue bands, the \qty{1}{h} infusions; open circles, the hours mapped in (a). The cycle was chosen because its entry rates are close to the medians of all four hourly chips (Figure~\ref{fig:supp_entry}a); entry differs between waits and channels, and in the third wait the low-glucose channel took up as much air as the control. Air from a brightfield rule on incubation frames registered onto the drying images (Section~\ref{sec:incubation_air}).}
+    \label{fig:supp_incair}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/supp/FigS2_air_entry_vs_refill.pdf}
+    \caption{The channels with bacteria took up less air because less air entered in the waits, not because the infusions removed more; where an infusion pushed air out, it also removed GFP. Four chips with hourly incubation frames (two WT, two \fliM{}). (a) Air entry in the no-flow waits 2--4 (7--\qty{24}{h}): air gained per hour, per unit of water present. (b) Share of the excess air (above the channel's own 0--\qty{1}{h} value) removed by the refill infusions 3 and 4, in channels with at least 0.03 excess air before the infusion (20 channels: low glucose 5, high glucose 7); two control values are negative because air was added during the infusion. (c) Pore GFP after an infusion divided by the GFP before it, for infusions that did and did not remove air (air share down by more than 0.05); 44 infusion--channel pairs in all five chips. Dots are channels (a, b) or infusion--channel pairs (c); boxes show the median and interquartile range. Chip-level $t$-tests; bacteria is the mean of the low- and high-glucose channels of a chip.}
+    \label{fig:supp_entry}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/supp/FigS3_position_on_the_chip.pdf}
+    \caption{No effect of channel position on the treatment differences in air and start saturation was detected; same-treatment neighbors differed in half-dry time by as much as the treatments did. The six channels sit in the same order on every chip, left to right: control 1, control 2, high 1, high 2, low 1, low 2; positions 1 and 6 are the edges, and the dry air enters on the control side. Each pair of channels with the same treatment is compared by the difference between its two positions (control 1 $-$ 2, high 3 $-$ 4, low 6 $-$ 5, the edge channel first where there is one). (a) Mean incubation air 7--\qty{24}{h} (four chips with hourly frames). (b) Start saturation (five chips; the low-glucose pair of one chip is left out because one of its channels started partly dry). (c) Half-dry time. Dots are chips; dashed line, no difference; dotted line, the treatment difference of Figure~\ref{fig:res_drying} for scale. $p$, one-sample $t$-test of the chip differences.}
+    \label{fig:supp_position}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/supp/FigS4_segmentation_check.pdf}
+    \caption{The fuller start of the channels with bacteria does not depend on the channels set by hand, and no wetter calling of GFP-rich pixels by the segmentation was detected. (a) Start saturation measured with one brightfield rule in every channel (the incubation air rule applied to the first drying frame), with no channel set by hand. The rule calls about 0.06 of the water air at grain edges in every channel, so its values lie about 0.06 below those of the final segmentation. The high-glucose channels of the chip with dense biofilm are left out, because the rule calls biofilm air. In the five channels set by hand to a full start, the rule found 0.01--0.17 air, within or near the false-air level of the other channels (0.03--0.15). Dots are channels; chip-level $t$-tests. (b) Segmentation error in the hand-labeled windows (153 windows in the channels with bacteria, five chips). Net error = (segmented water $-$ true water)/labeled pixels, so a value above 0 means too wet; shown is the net error of the GFP-rich pixels (the top \qty{10}{\percent} of the channel's pore GFP in that frame) minus that of the other pixels of the same window. Dots are windows. The windows were placed at errors of the segmentation, not at random, and the labels started pre-filled from the segmentation.}
+    \label{fig:supp_segcheck}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/supp/FigS5_drying_curves_every_channel.pdf}
+    \caption{Every channel's saturation during drying. One panel per chip (three WT, two \fliM{}), one line per channel, against the hours since the start of drying. Gray dashed, the controls (1, the edge channel next to the dry-air inlet; 2, the inner one); teal, low glucose; orange, high glucose (replicate 1 solid, replicate 2 dotted). Faded, the low-glucose channel that started partly dry and is left out of all pooled figures. Dotted vertical line, the chip's drainage onset, the first frame in which any channel is 0.10 below its start (7.0, 14.5, 12.5, 11.0 and \qty{7.0}{h}); Figure~\ref{fig:res_drying}c aligns the chips on this time. Five channels start at exactly 1 because the experimenter judged them fully water-filled at the start.}
+    \label{fig:supp_curves}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/supp/FigS6_air_pockets_seed_drainage.pdf}
+    \caption{The drainage spread from the air already present at the start. The water in channels with bacteria lay farther from that air; at equal distance no later drainage than in the controls was detected. SNOW pore bodies that were water at the start of drying, in the 24 channels that had start air (the five channels set to a full start have none). Distance is measured from the pore body to the nearest air pocket present at the start. (a) Median distance of the water to the start air, per channel (log scale). Dots are channels; boxes show the median and interquartile range. (b) Drain time of the pore bodies (hours since the chip's drainage onset) against their distance to the start air. Lines, mean of the chip means; bands, $\pm$ SD over the chips; drawn where at least three chips have the distance bin. Chip-level $t$-tests.}
+    \label{fig:supp_airseed}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{Figures/supp/FigS7_gfp_rich_pores_drain_no_later.pdf}
+    \caption{No later drainage of GFP-rich than of GFP-poor pore bodies of the same size was detected. In each channel with bacteria, the SNOW pore bodies that were water at the start were sorted into five size classes by inscribed radius and, within each class, into quarters by their start GFP; the drain time of a body is given relative to the mean of its size class. (a) Drain time by GFP quarter, WT (11 channels, three chips); teal, low glucose; orange, high glucose. The most-GFP quarters had about six times the GFP of the least-GFP quarters. (b) Most- minus least-GFP quarter per channel, both genotypes (19 channels, five chips). The result was the same within $3 \times 3$ position blocks of the channel. In \fliM{} the GFP lies near the background, so its quarters are less reliable. Dots are channels; chip-level $t$-test.}
+    \label{fig:supp_gfpbodies}
+\end{figure}
