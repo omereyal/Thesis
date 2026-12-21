@@ -48,6 +48,8 @@
 \begin{document}
 
 \onehalfspacing
+\pagestyle{empty}
+\pagenumbering{roman}
 
 \input{cover}
 \input{cover_heb}
@@ -58,9 +60,13 @@
 
 \selectlanguage{english}
 
+\input{Abbreviations}
+
 \clearpage
 \tableofcontents
 \clearpage
+\pagestyle{plain}
+\pagenumbering{arabic}
 
 \input{Introduction}
 
