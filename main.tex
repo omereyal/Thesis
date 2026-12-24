@@ -36,6 +36,21 @@
 \usetikzlibrary{spy}
 \usepackage{float}
 \usepackage{wrapfig}
+\usepackage[section]{placeins}
+% let large figures share a page with text instead of taking a page of their own
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{topnumber}{2}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+% keep each figure inside its own subsection and subsubsection
+\let\OldSubsection\subsection
+\renewcommand{\subsection}{\FloatBarrier\OldSubsection}
+\let\OldSubsubsection\subsubsection
+\renewcommand{\subsubsection}{\FloatBarrier\OldSubsubsection}
+\usepackage{needspace}
 \usepackage{setspace}
 
 
