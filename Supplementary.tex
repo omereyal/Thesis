@@ -6,6 +6,15 @@
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\theHfigure}{S\arabic{figure}}
 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.45\linewidth]{Figures/supp/FigS8_flow_speed_pdf.pdf}
+    \caption{In the infusion flow of the incubation, the GFP signal was located mainly, but not exclusively, in slow flow. Probability density of $u/\langle u \rangle$, the local flow speed normalized by the mean speed over the channel's pore space, over the pore space (dashed) and weighted by the GFP signal (low and high glucose); log scales. Three WT chips (11 channels with bacteria; the low-glucose replicate 2 of one chip is excluded). Flow, the simulated incubation infusion of Figure~\ref{fig:res_flow}a (depth-averaged Stokes--Brinkman flow solved by finite elements; velocity averaged in \qty{2}{\micro\meter} blocks); GFP signal at the start of drying, above the control background. Curves, mean of the chip means; bands, $\pm$ SD over the three chips. Below the mean speed, the GFP-weighted curves lie above the pore-space curve, and above the mean speed they lie below it. Their ratio and the corresponding tests are shown in Figure~\ref{fig:res_flow}c. The median $u/\langle u \rangle$ at the GFP signal was 0.77 times that of the pore space (10/11 channels, 3/3 chips; $p = 0.02$; chip-level $t$-test). Beyond $10\,\langle u \rangle$ there were too few pixels to show.}
+    \label{fig:supp_flowpdf}
+\end{figure}
+
+
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth]{Figures/supp/FigS1_incubation_air_maps.pdf}
@@ -16,7 +25,7 @@
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth]{Figures/supp/FigS2_air_entry_vs_refill.pdf}
-    \caption{The channels with bacteria took up less air because less air entered during the no-flow periods. No larger removal of air by the infusions was detected, and where an infusion displaced air, it also removed GFP. Four chips with hourly incubation frames (two WT, two \fliM{}). (a) Air entry in the no-flow periods 2--4 (7--\qty{24}{h}): air gained per hour, per unit of water present. (b) Share of the excess air (above the channel's own 0--\qty{1}{h} value) removed by infusions 3 and 4, in channels with at least 0.03 excess air before the infusion (20 channels: low glucose 5, high glucose 7); two control values are negative because air was added during the infusion. (c) Pore GFP after an infusion divided by the GFP before it, for infusions that did and did not remove air (air share down by more than 0.05); 44 infusion--channel pairs in all five chips. Dots are channels (a, b) or infusion--channel pairs (c); boxes show the median and interquartile range. Chip-level $t$-tests; bacteria is the mean of the low- and high-glucose channels of a chip.}
+    \caption{The channels with bacteria took up less air because less air entered during the no-flow periods. No larger removal of air by the infusions was detected, and where an infusion displaced air, it also removed GFP. Four chips with hourly incubation frames (two WT, two \fliM{}). (a) Air entry in the no-flow periods 2--4 (7--\qty{24}{h}): air gained per hour, per unit of water present. (b) Share of the excess air (above the channel's own 0--\qty{1}{h} value) removed by infusions 3 and 4, in channels with at least 0.03 excess air before the infusion (20 channels: low glucose 5, high glucose 7); two control values are negative because air was added during the infusion. (c) Pore GFP after an infusion divided by the GFP before it, for infusions that did and did not remove air (air share down by more than 0.05); 42 infusion--channel pairs from the same four chips. Dots are channels (a, b) or infusion--channel pairs (c); boxes show the median and interquartile range. Chip-level $t$-tests; bacteria is the mean of the low- and high-glucose channels of a chip.}
     \label{fig:supp_entry}
 \end{figure}
 
@@ -55,9 +64,3 @@
     \label{fig:supp_gfpbodies}
 \end{figure}
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.45\linewidth]{Figures/supp/FigS8_flow_speed_pdf.pdf}
-    \caption{In the infusion flow of the incubation, the GFP signal was located mainly, but not exclusively, in slow flow. Probability density of $u/\langle u \rangle$, the local flow speed normalized by the mean speed over the channel's pore space, over the pore space (dashed) and weighted by the GFP signal (low and high glucose); log scales. Three WT chips (11 channels with bacteria; the low-glucose replicate 2 of one chip is excluded). Flow, the simulated incubation infusion of Figure~\ref{fig:res_flow}a (depth-averaged Stokes--Brinkman flow solved by finite elements; velocity averaged in \qty{2}{\micro\meter} blocks); GFP signal at the start of drying, above the control background. Curves, mean of the chip means; bands, $\pm$ SD over the three chips. Below the mean speed, the GFP-weighted curves lie above the pore-space curve, and above the mean speed they lie below it. Their ratio and the corresponding tests are shown in Figure~\ref{fig:res_flow}c. The median $u/\langle u \rangle$ at the GFP signal was 0.77 times that of the pore space (10/11 channels, 3/3 chips; $p = 0.02$; chip-level $t$-test). Beyond $10\,\langle u \rangle$ there were too few pixels to show.}
-    \label{fig:supp_flowpdf}
-\end{figure}
